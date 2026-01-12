@@ -1,3 +1,8 @@
+create table category (
+  id int unsigned primary key auto_increment not null,
+  name varchar(100) not null unique
+);
+
 create table user (
   id int unsigned primary key auto_increment not null,
   email varchar(255) not null unique,
@@ -14,10 +19,7 @@ create table program (
   category_id int unsigned not null,
   foreign key(category_id) references category(id)
 );
-create table category (
-  id int unsigned primary key auto_increment not null,
-  name varchar(100) not null unique
-);
+
 create table item (
   id int unsigned primary key auto_increment not null,
   title varchar(255) not null,
