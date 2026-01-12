@@ -4,7 +4,6 @@ import "dotenv/config";
 import fs from "node:fs";
 import path from "node:path";
 
-// Build the path to the schema SQL file
 const schema = path.join(__dirname, "../../server/database/schema.sql");
 
 // Get database connection details from .env file

@@ -2,7 +2,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { RouterProvider, createBrowserRouter } from "react-router";
-
+import Programs from "./programs"
 /* ************************************************************************* */
 
 // Import the main app component
@@ -23,6 +23,10 @@ const router = createBrowserRouter([
     path: "/", // The root path
     element: <App />, // Renders the App component for the home page
   },
+  {
+  path: "/programs",
+  element: <Programs />, // Renders the Programs component
+},
   // Try adding a new route! For example, "/about" with an About component
 ]);
 
@@ -40,6 +44,8 @@ createRoot(rootElement).render(
     <RouterProvider router={router} />
   </StrictMode>,
 );
+
+
 
 /**
  * Helpful Notes:
